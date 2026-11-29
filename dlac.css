@@ -1,0 +1,268 @@
+
+/* GENERAL PAGE STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F6F9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #002D62;
+    color: white;
+    padding: 20px 40px;
+}
+
+header h1 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background-color: #002D62;
+    padding: 12px 40px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 30px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #C9A63A;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 25, 55, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-overlay h2 {
+    font-size: 36px;
+}
+
+/* MAIN CONTENT */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.section-title {
+    text-align: center;
+    color: #002D62;
+    margin-bottom: 25px;
+}
+
+/* LOAN PRODUCT CARDS */
+.loan-cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+}
+
+.loan-card {
+    flex: 1;
+    min-width: 230px;
+    background-color: white;
+    border: 1px solid #DDD;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.loan-card h3 {
+    color: #002D62;
+    margin-bottom: 15px;
+}
+
+.loan-card p {
+    margin-bottom: 15px;
+}
+
+/* BUTTONS */
+.apply-button {
+    display: inline-block;
+    background-color: #002D62;
+    color: #C9A63A;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.apply-button:hover {
+    background-color: #01458F;
+}
+
+/* COMPARISON TABLE */
+.table-container {
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #CCC;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #002D62;
+    color: white;
+}
+
+.comparison-title {
+    background-color: #C9A63A;
+    color: #002D62;
+    font-size: 18px;
+}
+
+/* APPLICATION FORM */
+.form-container {
+    width: 90%;
+    max-width: 750px;
+    margin: 35px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #DDD;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #002D62;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #BBB;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #002D62;
+}
+
+.declaration {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.declaration input {
+    margin-top: 5px;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #002D62;
+    color: #C9A63A;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #01458F;
+}
+
+/* FOOTER */
+footer {
+    background-color: #002D62;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 35px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+    header {
+        padding: 18px;
+    }
+
+    nav {
+        padding: 12px 18px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 12px 5px 0;
+    }
+
+    .hero-overlay h2 {
+        font-size: 26px;
+    }
+
+    .loan-cards {
+        flex-direction: column;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+}
